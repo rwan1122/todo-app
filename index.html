@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/3cee92f422.js" crossorigin="anonymous"></script>
+  </head>
+  <body class="nunito-font">
+      <h1 class="title">Todo App</h1>
+      
+      <div class="todoContainer">
+        <div class="inputForm ">  
+          <input type="text" class="taskInput nunito-font" placeholder="your task"/>
+          <button type="button" class="addBtn nunito-font">Add</button>
+        </div>
+
+        <div class="middlePartContainer">
+          <div class="filterContainer inter-font">
+            <div class="filterBox">
+              <button class="filterBtn">
+                <i class="fa-solid fa-angle-down filterIcon"></i>
+              </button>
+              <p class="chosenOption"></p>
+            </div>
+              
+            <div class="filterOptionsContainer">
+              <ul class="filterOptions">
+                <li class="filterOption" data-filter="all">
+                  <button type="button" class="filterOptionBtn">
+                    All
+                  </button>
+                </li>
+                <li class="filterOption" data-filter="pending">
+                  <button type="button" class="filterOptionBtn">
+                    Pending
+                  </button>
+                </li>
+                <li class="filterOption" data-filter="completed">
+                  <button type="button" class="filterOptionBtn">
+                    Completed
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+  
+          <div class="tasksCounterContainer">
+            <ul class="counterList">
+              <li class="totalCounter"></li>
+              <li class="pendingCounter"></li>
+              <li class="completedCounter"></li>
+            </ul>
+          </div>
+
+          <div class="ascDescOrderContainer">
+            <button type="button" class="sortBtn" data-order="ascending">
+              <i class="fa-solid fa-arrow-down-short-wide sortIcon"></i>
+            </button>
+            <button type="button" class="sortBtn" data-order="descending">
+              <i class="fa-solid fa-arrow-up-short-wide sortIcon"></i>
+            </button>
+          </div>
+        </div>
+        
+        <div class="tasksContainer">
+        </div>
+
+        <div class="clearContainer">
+          <button type="button" class="clearBtn inter-font">Clear completed tasks</button>
+        </div>
+
+      </div>
+
+      <dialog class="popupContainer" aria-labelledby="popupTitle" dir="ltr">
+        <div class="closeIconContainer">
+          <i class="fa-solid fa-xmark closeIcon"></i>
+        </div>
+
+        <h2 class="popupTitle">Edit Task</h2>
+
+        <!-- <label for="popupTaskName">New name</label> -->
+        <input id="popupTaskName" class="inter-font" type="text" placeholder="New task name" />
+
+        <div class="popupBtnsContainer">
+          <button type="button" class="cancelPopup">Cancel</button>
+          <button type="button" class="savePopup">Save</button>
+        </div>
+      </dialog>
+
+      <script type="module" src="scripts/index.js"></script>
+  </body>
+</html>

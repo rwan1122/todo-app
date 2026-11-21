@@ -1,0 +1,390 @@
+:root{
+  --primary-btn-background: #066997;
+  --secondary-btn-background: #e63946;
+  --task-background: #00578038;
+  --primary-text: #1d3557;
+  --input-background: #d4d6d8d2;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family:  Verdana, Geneva, Tahoma, sans-serif
+}
+
+.inter-font {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nunito-font {
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.title {
+  margin-top: 25px;
+  color: var(--primary-text);
+  text-align: center;
+}
+
+.todoContainer{
+  margin-top: 50px;
+}
+
+.inputForm{
+  width: 70%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  
+}
+
+.taskInput{
+  width: 75%;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  background-color: var(--input-background);
+  font-size: 17px;
+}
+
+.addBtn{
+  width: 20%;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--primary-btn-background);
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.middlePartContainer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 80%;
+  margin: auto;
+}
+
+
+/* filter box styles */
+.filterContainer{
+  margin: 20px 0;
+  width: 200px;
+}
+
+.filterBox{
+  border:1px solid var(--primary-btn-background);
+  border-radius: 7px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 0px;
+  position: relative;
+}
+
+.filterBtn{
+  background-color: #ffffff00;
+  color: var(--primary-btn-background);
+  border: none;
+  border-right: 1px solid var(--primary-btn-background);
+  cursor: pointer;
+  padding: 8px 20px;
+}
+
+.filterBox .chosenOption{
+  color: var(--primary-btn-background);
+  margin: 0 auto;
+}
+
+
+.filterOptionsContainer{
+  background-color: var(--primary-btn-background);
+  position: absolute;
+  width: inherit;
+  border: 1px solid var(--primary-btn-background);
+  border-radius: 7px;
+  text-align: center;
+  margin-top: 5px;
+  display: none;
+}
+
+.visible{
+  display: block;
+}
+
+.filterOptions{
+  color: white;
+}
+
+.filterOptions li{
+  list-style-type: none;
+  cursor: pointer;
+}
+
+.filterOptionBtn{
+  border: none;
+  background-color: inherit;
+  color: white;
+  cursor: pointer;
+  font-size: 17px;
+  margin: 5px auto;
+  padding: 5px;
+  transition: 0.2s;
+}
+
+.filterOptions li:hover .filterOptionBtn{
+  text-shadow: 0 0 3px #48cae4;
+}
+
+
+
+/* counter box styles */
+.counterList{
+  display: flex;
+  /* gap: 30px; */
+}
+
+.counterList li{
+  list-style-type: none;
+  text-align: center;
+  color: var(--primary-text);
+  padding: 0 20px;
+}
+
+.counterList >li +li{
+  border-left: 1px solid var(--primary-text);
+}
+
+
+
+/* ascDesc order box */
+.ascDescOrderContainer{
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.sortIcon{
+  color: var(--primary-text);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.sortBtn{
+  border: none;
+  background-color: inherit;
+}
+
+.activeSortBtn .sortIcon{
+  color: #399caf;
+}
+
+
+
+/* tasks list styles */
+.tasksList{
+  width: 80%;
+  margin: 20px auto;
+}
+
+.noTaskText{
+  text-align: center;
+  color: #1d3557be;
+  font-size: 20px;
+  margin: 50px 0;
+}
+
+.tasksList li{
+  list-style-type: none;
+  margin: 20px 0px;
+  /* display: flex;
+  justify-content: space-between; */
+  background-color: var(--task-background);
+  padding: 15px 20px;
+  border-radius: 5px;
+}
+
+.taskUpperContainer{
+  display: flex;
+  justify-content: space-between;
+}
+
+.taskLeftSide{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.taskRightSide{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.tasksList li p{
+  padding: 10px 15px;
+  border-radius: 7px;
+}
+
+.taskName{
+  color: var(--primary-text);
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+
+.delTaskBtn, .editTaskBtn, .taskStatusBtn{
+  border: none;
+  background-color: inherit;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  /* outline: 2px solid #23405c; */
+  outline-offset: 3px;
+}
+
+.delIcon, .editIcon, .taskStatusIcon{
+  color: var(--primary-text);
+  font-size: 25px;
+}
+
+.taskLowerConaier{
+  display: flex;
+}
+
+.taskDate, .updatedTaskDate{
+  /* color: var(--primary-text); */
+  color: rgb(94, 106, 128);
+  font-size: 15px;
+}
+
+
+
+/* clear completed tasks */
+.clearContainer{
+  display: flex;
+  justify-content: center;
+  margin: 50px 0;
+}
+
+.clearBtn{
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--primary-btn-background);
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+
+/* popup styles */
+.popupContainer{
+  margin: auto;
+  border: none;
+  width: min(400px, 90vw);
+  padding: 24px;
+  border-radius: 12px;
+  background: white;
+}
+
+.popupContainer::backdrop{
+  background: #00000059;
+}
+
+.popupTitle{
+  text-align: center;
+  color: var(--primary-text);
+}
+
+#popupTaskName{
+  border: none;
+  outline: none;
+  border-radius: 7px;
+  padding: 10px 20px;
+  background-color: var(--input-background);
+  width: 100%;
+  margin: 25px 0;
+  font-size: 17px;
+}
+
+.popupBtnsContainer{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.popupBtnsContainer button{
+  border: none;
+  border-radius: 7px;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.cancelPopup{
+  background-color: var(--secondary-btn-background);
+}
+
+.savePopup{
+  background-color: var(--primary-btn-background);
+}
+
+.closeIconContainer{
+  display: flex;
+  justify-content: end;
+}
+
+.closeIcon{
+  color: var(--primary-text);
+  cursor: pointer;
+}
+
+
+@media (max-width: 755px) {
+  .inputForm{
+    width: 80%;
+  }
+
+  .middlePartContainer{
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px 12px;
+    margin: 20px auto;
+  }
+
+  .filterContainer{
+    flex: 1;
+    min-width: 0;
+    max-width: 200px;
+    margin: auto;
+  }
+
+  .tasksCounterContainer{
+    order: 1;
+    width: 100%;
+  }
+
+  .counterList{
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .counterList li{
+    padding: 0 8px;
+  }
+}
