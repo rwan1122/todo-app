@@ -4,6 +4,8 @@ A task management application built with HTML, CSS, and vanilla JavaScript.
 
 Live demo: https://rwan1122.github.io/todo-app/
 
+![Todo App screenshot](todo-screenshot.jpg)
+
 ## Features
 
 - Add, edit, and delete tasks.
