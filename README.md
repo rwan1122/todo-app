@@ -2,6 +2,8 @@
 
 A task management application built with HTML, CSS, and vanilla JavaScript.
 
+Live demo: https://rwan1122.github.io/todo-app/
+
 ## Features
 
 - Add, edit, and delete tasks.
@@ -46,6 +48,3 @@ A task management application built with HTML, CSS, and vanilla JavaScript.
 - Validating stored data.
 - Handling missing or invalid dates.
 - Testing responsive layouts and long text.
-
-## You Can Visit My Website here
-https://rwan1122.github.io/todo-app/
